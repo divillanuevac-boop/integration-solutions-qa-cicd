@@ -86,7 +86,7 @@ Tras la primera release, el escaneo de Trivy **bloqueó la publicación** de la 
 
 ## Imagen en Docker Hub
 
-https://hub.docker.com/r/TU_USUARIO_DOCKERHUB/integration-solutions-qa
+https://hub.docker.com/r/divillanuevac/integration-solutions-qa
 
 ```bash
 docker pull TU_USUARIO_DOCKERHUB/integration-solutions-qa:latest
