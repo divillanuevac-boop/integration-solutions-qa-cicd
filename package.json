@@ -4,7 +4,7 @@
      "main": "index.js",
      "scripts": {
           "test": "jest",
-          "test:coverage": "run-tests.bat"
+          "test:coverage": "jest --coverage"
      },
      "license": "ISC",
      "jest": {
