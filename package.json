@@ -19,7 +19,7 @@
           "coverageDirectory": "coverage"
      },
      "devDependencies": {
-          "cross-spawn": "^7.1.2",
+          "cross-spawn": "^8.0.0",
           "jest": "^30.5.2"
      }
 }
