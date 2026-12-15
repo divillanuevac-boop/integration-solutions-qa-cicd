@@ -89,8 +89,8 @@ Tras la primera release, el escaneo de Trivy **bloqueó la publicación** de la 
 https://hub.docker.com/r/divillanuevac/integration-solutions-qa
 
 ```bash
-docker pull TU_USUARIO_DOCKERHUB/integration-solutions-qa:latest
-docker run --rm TU_USUARIO_DOCKERHUB/integration-solutions-qa:latest
+docker pull divillanuevac/integration-solutions-qa:latest
+docker run --rm divillanuevac/integration-solutions-qa:latest
 ```
 
 ## Análisis de código y seguridad
