@@ -17,9 +17,8 @@ describe("Calculadora", () => {
   test("lanza error al dividir por cero", () => {
     expect(() => dividir(1, 0)).toThrow("No se puede dividir por cero");
   });
-
-  test("detecta si un número es par (falla a propósito)", () => {
-    expect(esPar(3)).toBe(true);
+  test("detecta si un número es par", () => {
+    expect(esPar(4)).toBe(true);
+    expect(esPar(3)).toBe(false);
   });
-
 });
