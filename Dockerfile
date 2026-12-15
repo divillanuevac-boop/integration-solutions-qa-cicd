@@ -1,7 +1,8 @@
-FROM node:20-alpine
+FROM node:24-alpine
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci
+RUN npm ci && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
 COPY --chown=node:node . .
+RUN chown node:node /app
 USER node
-CMD ["npm", "test"]
+CMD ["node", "node_modules/jest/bin/jest.js"]
